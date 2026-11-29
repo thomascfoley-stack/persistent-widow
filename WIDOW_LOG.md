@@ -1691,3 +1691,8 @@ First night's evidence:
 - workflow: smoke
 - conclusion: failure
 - commit: 18a888c
+
+## 2026-11-29 smoke
+- workflow: smoke
+- conclusion: failure
+- commit: dbc8cae
