@@ -1966,3 +1966,8 @@ First night's evidence:
 - workflow: smoke
 - conclusion: failure
 - commit: e0fbbdd
+
+## 2026-12-01 scout
+- workflow: scout
+- conclusion: failure
+- commit: 6cee210
