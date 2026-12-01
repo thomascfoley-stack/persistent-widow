@@ -2011,3 +2011,8 @@ First night's evidence:
 - workflow: smoke
 - conclusion: failure
 - commit: 95e8f44
+
+## 2026-12-01 smoke
+- workflow: smoke
+- conclusion: failure
+- commit: f92ed6d
