@@ -326,6 +326,7 @@
     "/read/rut/2",
     "/read/sng/2",
     "/read/sng/3",
+    "/read/sng/4",
     "/read/sng/5",
     "/read/sng/8",
     "/read/tit/1",
@@ -377,7 +378,7 @@
     "/desk"
   ],
   "discovered": {
-    "lastCrawl": "2026-12-01T08:16:46.808Z",
+    "lastCrawl": "2026-12-02T08:15:53.800Z",
     "journalRoute": "/prayers",
     "journalHits": [
       "/prayers (Prayer journal)"
