@@ -2086,3 +2086,8 @@ First night's evidence:
 - workflow: smoke
 - conclusion: failure
 - commit: 84e2421
+
+## 2026-12-02 smoke
+- workflow: smoke
+- conclusion: failure
+- commit: fedd64a
