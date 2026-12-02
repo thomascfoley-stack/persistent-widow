@@ -2091,3 +2091,8 @@ First night's evidence:
 - workflow: smoke
 - conclusion: failure
 - commit: fedd64a
+
+## 2026-12-02 scout
+- workflow: scout
+- conclusion: failure
+- commit: 793513d
