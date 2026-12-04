@@ -67,6 +67,7 @@
     "/read/1sa/30",
     "/read/1th/4",
     "/read/1th/5",
+    "/read/1ti/1",
     "/read/1ti/2",
     "/read/1ti/6",
     "/read/2ch/25",
@@ -97,6 +98,7 @@
     "/read/act/1",
     "/read/act/10",
     "/read/act/14",
+    "/read/act/18",
     "/read/act/2",
     "/read/act/4",
     "/read/act/8",
@@ -210,6 +212,7 @@
     "/read/job/14",
     "/read/job/19",
     "/read/job/23",
+    "/read/job/28",
     "/read/job/35",
     "/read/job/4",
     "/read/job/42",
@@ -239,6 +242,7 @@
     "/read/mat/16",
     "/read/mat/18",
     "/read/mat/20",
+    "/read/mat/21",
     "/read/mat/24",
     "/read/mat/26",
     "/read/mat/3",
@@ -382,7 +386,7 @@
     "/desk"
   ],
   "discovered": {
-    "lastCrawl": "2026-12-03T08:16:15.467Z",
+    "lastCrawl": "2026-12-04T08:12:15.144Z",
     "journalRoute": "/prayers",
     "journalHits": [
       "/prayers (Prayer journal)"
