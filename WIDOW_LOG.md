@@ -2596,3 +2596,8 @@ First night's evidence:
 - workflow: smoke
 - conclusion: failure
 - commit: 100d562
+
+## 2026-12-06 smoke
+- workflow: smoke
+- conclusion: failure
+- commit: 33ff906
