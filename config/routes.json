@@ -329,7 +329,9 @@
     "/read/rev/4",
     "/read/rom/1",
     "/read/rom/12",
+    "/read/rom/13",
     "/read/rom/14",
+    "/read/rom/15",
     "/read/rom/3",
     "/read/rom/5",
     "/read/rom/6",
@@ -390,7 +392,7 @@
     "/desk"
   ],
   "discovered": {
-    "lastCrawl": "2026-12-07T08:14:03.983Z",
+    "lastCrawl": "2026-12-08T08:12:15.728Z",
     "journalRoute": "/prayers",
     "journalHits": [
       "/prayers (Prayer journal)"
