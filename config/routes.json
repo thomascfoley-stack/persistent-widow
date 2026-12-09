@@ -156,6 +156,7 @@
     "/read/heb/6",
     "/read/heb/8",
     "/read/heb/9",
+    "/read/hos/12",
     "/read/hos/13",
     "/read/hos/14",
     "/read/hos/8",
@@ -165,6 +166,7 @@
     "/read/isa/25",
     "/read/isa/26",
     "/read/isa/28",
+    "/read/isa/30",
     "/read/isa/32",
     "/read/isa/33",
     "/read/isa/35",
@@ -256,6 +258,7 @@
     "/read/mat/7",
     "/read/mic/6",
     "/read/mic/7",
+    "/read/mrk/12",
     "/read/mrk/14",
     "/read/mrk/16",
     "/read/mrk/3",
@@ -273,6 +276,7 @@
     "/read/pro/16",
     "/read/pro/18",
     "/read/pro/2",
+    "/read/pro/21",
     "/read/pro/24",
     "/read/pro/28",
     "/read/pro/29",
@@ -392,7 +396,7 @@
     "/desk"
   ],
   "discovered": {
-    "lastCrawl": "2026-12-08T08:12:15.728Z",
+    "lastCrawl": "2026-12-09T08:14:42.798Z",
     "journalRoute": "/prayers",
     "journalHits": [
       "/prayers (Prayer journal)"
