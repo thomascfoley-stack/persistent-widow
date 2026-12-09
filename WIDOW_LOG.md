@@ -2911,3 +2911,8 @@ First night's evidence:
 - workflow: smoke
 - conclusion: failure
 - commit: ba85203
+
+## 2026-12-09 smoke
+- workflow: smoke
+- conclusion: failure
+- commit: bed768c
