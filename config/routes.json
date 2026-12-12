@@ -147,6 +147,7 @@
     "/read/gen/3",
     "/read/gen/5",
     "/read/hab/2",
+    "/read/hab/3",
     "/read/hag/2",
     "/read/heb/1",
     "/read/heb/10",
@@ -357,6 +358,7 @@
     "/read/zec/11",
     "/read/zec/13",
     "/read/zec/4",
+    "/read/zep/3",
     "/settings"
   ],
   "library": [
@@ -401,7 +403,7 @@
     "/desk"
   ],
   "discovered": {
-    "lastCrawl": "2026-12-11T08:13:56.147Z",
+    "lastCrawl": "2026-12-12T08:12:54.963Z",
     "journalRoute": "/prayers",
     "journalHits": [
       "/prayers (Prayer journal)"
