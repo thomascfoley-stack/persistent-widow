@@ -205,6 +205,7 @@
     "/read/jer/2",
     "/read/jer/23",
     "/read/jer/32",
+    "/read/jer/33",
     "/read/jer/8",
     "/read/jhn/1",
     "/read/jhn/10",
@@ -324,7 +325,9 @@
     "/read/psa/62",
     "/read/psa/63",
     "/read/psa/65",
+    "/read/psa/66",
     "/read/psa/68",
+    "/read/psa/69",
     "/read/psa/72",
     "/read/psa/73",
     "/read/psa/74",
@@ -335,6 +338,7 @@
     "/read/psa/91",
     "/read/psa/93",
     "/read/rev/1",
+    "/read/rev/15",
     "/read/rev/20",
     "/read/rev/21",
     "/read/rev/22",
@@ -406,7 +410,7 @@
     "/desk"
   ],
   "discovered": {
-    "lastCrawl": "2026-12-13T08:13:14.908Z",
+    "lastCrawl": "2026-12-14T08:15:48.205Z",
     "journalRoute": "/prayers",
     "journalHits": [
       "/prayers (Prayer journal)"
