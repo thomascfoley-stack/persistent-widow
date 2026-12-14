@@ -3656,3 +3656,8 @@ First night's evidence:
 - workflow: smoke
 - conclusion: failure
 - commit: e2a4fab
+
+## 2026-12-14 smoke
+- workflow: smoke
+- conclusion: failure
+- commit: 2784e21
