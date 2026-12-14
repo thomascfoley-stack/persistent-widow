@@ -3621,3 +3621,8 @@ First night's evidence:
 - workflow: smoke
 - conclusion: failure
 - commit: aca9f2a
+
+## 2026-12-14 smoke
+- workflow: smoke
+- conclusion: failure
+- commit: 0992f69
