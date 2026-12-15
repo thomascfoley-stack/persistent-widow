@@ -60,6 +60,7 @@
     "/read/1ki/6",
     "/read/1pe/1",
     "/read/1pe/2",
+    "/read/1pe/3",
     "/read/1pe/4",
     "/read/1pe/5",
     "/read/1sa/15",
@@ -209,6 +210,7 @@
     "/read/jer/8",
     "/read/jhn/1",
     "/read/jhn/10",
+    "/read/jhn/11",
     "/read/jhn/12",
     "/read/jhn/13",
     "/read/jhn/14",
@@ -268,6 +270,7 @@
     "/read/mat/7",
     "/read/mic/6",
     "/read/mic/7",
+    "/read/mrk/10",
     "/read/mrk/12",
     "/read/mrk/14",
     "/read/mrk/16",
@@ -354,6 +357,7 @@
     "/read/rom/6",
     "/read/rom/8",
     "/read/rom/9",
+    "/read/rut/1",
     "/read/rut/2",
     "/read/sng/2",
     "/read/sng/3",
@@ -410,7 +414,7 @@
     "/desk"
   ],
   "discovered": {
-    "lastCrawl": "2026-12-14T08:15:48.205Z",
+    "lastCrawl": "2026-12-15T08:14:38.572Z",
     "journalRoute": "/prayers",
     "journalHits": [
       "/prayers (Prayer journal)"
