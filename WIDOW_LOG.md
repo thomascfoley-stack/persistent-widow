@@ -3886,3 +3886,8 @@ First night's evidence:
 - workflow: smoke
 - conclusion: failure
 - commit: df2a450
+
+## 2026-12-16 smoke
+- workflow: smoke
+- conclusion: failure
+- commit: 0785508
