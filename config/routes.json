@@ -161,6 +161,7 @@
     "/read/heb/13",
     "/read/heb/2",
     "/read/heb/3",
+    "/read/heb/4",
     "/read/heb/5",
     "/read/heb/6",
     "/read/heb/8",
@@ -235,6 +236,7 @@
     "/read/job/4",
     "/read/job/42",
     "/read/job/5",
+    "/read/jol/2",
     "/read/jos/22",
     "/read/jos/3",
     "/read/jud/1",
@@ -416,7 +418,7 @@
     "/desk"
   ],
   "discovered": {
-    "lastCrawl": "2026-12-17T08:11:41.693Z",
+    "lastCrawl": "2026-12-18T08:10:10.744Z",
     "journalRoute": "/prayers",
     "journalHits": [
       "/prayers (Prayer journal)"
