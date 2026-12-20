@@ -4406,3 +4406,8 @@ First night's evidence:
 - workflow: smoke
 - conclusion: failure
 - commit: edd9463
+
+## 2026-12-20 smoke
+- workflow: smoke
+- conclusion: failure
+- commit: f54aadb
