@@ -138,6 +138,7 @@
     "/read/exo/3",
     "/read/exo/33",
     "/read/exo/34",
+    "/read/ezk/36",
     "/read/ezr/7",
     "/read/ezr/9",
     "/read/gal/1",
@@ -208,6 +209,7 @@
     "/read/jer/15",
     "/read/jer/2",
     "/read/jer/23",
+    "/read/jer/31",
     "/read/jer/32",
     "/read/jer/33",
     "/read/jer/8",
@@ -421,7 +423,7 @@
     "/desk"
   ],
   "discovered": {
-    "lastCrawl": "2026-12-19T08:09:45.765Z",
+    "lastCrawl": "2026-12-20T08:10:34.187Z",
     "journalRoute": "/prayers",
     "journalHits": [
       "/prayers (Prayer journal)"
