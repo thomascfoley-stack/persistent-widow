@@ -4411,3 +4411,8 @@ First night's evidence:
 - workflow: smoke
 - conclusion: failure
 - commit: f54aadb
+
+## 2026-12-21 smoke
+- workflow: smoke
+- conclusion: failure
+- commit: 304c2a7
