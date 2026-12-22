@@ -4541,3 +4541,8 @@ First night's evidence:
 - workflow: smoke
 - conclusion: failure
 - commit: fedb028
+
+## 2026-12-22 smoke
+- workflow: smoke
+- conclusion: failure
+- commit: af746ee
