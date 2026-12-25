@@ -72,6 +72,7 @@
     "/read/1th/5",
     "/read/1ti/1",
     "/read/1ti/2",
+    "/read/1ti/3",
     "/read/1ti/6",
     "/read/2ch/25",
     "/read/2ch/30",
@@ -202,6 +203,7 @@
     "/read/isa/64",
     "/read/isa/65",
     "/read/isa/66",
+    "/read/isa/7",
     "/read/isa/8",
     "/read/isa/9",
     "/read/jas/1",
@@ -432,7 +434,7 @@
     "/desk"
   ],
   "discovered": {
-    "lastCrawl": "2026-12-24T08:11:10.112Z",
+    "lastCrawl": "2026-12-25T08:10:57.009Z",
     "journalRoute": "/prayers",
     "journalHits": [
       "/prayers (Prayer journal)"
