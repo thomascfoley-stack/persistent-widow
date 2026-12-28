@@ -293,6 +293,7 @@
     "/read/mrk/12",
     "/read/mrk/14",
     "/read/mrk/16",
+    "/read/mrk/2",
     "/read/mrk/3",
     "/read/mrk/4",
     "/read/nam/1",
@@ -438,7 +439,7 @@
     "/desk"
   ],
   "discovered": {
-    "lastCrawl": "2026-12-27T08:10:09.076Z",
+    "lastCrawl": "2026-12-28T08:12:16.579Z",
     "journalRoute": "/prayers",
     "journalHits": [
       "/prayers (Prayer journal)"
