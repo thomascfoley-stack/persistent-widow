@@ -5601,3 +5601,8 @@ First night's evidence:
 - workflow: smoke
 - conclusion: failure
 - commit: d3d2cfa
+
+## 2026-12-30 smoke
+- workflow: smoke
+- conclusion: failure
+- commit: a464d25
