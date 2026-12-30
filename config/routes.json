@@ -131,6 +131,7 @@
     "/read/ecc/1",
     "/read/ecc/10",
     "/read/ecc/2",
+    "/read/ecc/7",
     "/read/ecc/9",
     "/read/eph/1",
     "/read/eph/2",
@@ -441,7 +442,7 @@
     "/desk"
   ],
   "discovered": {
-    "lastCrawl": "2026-12-29T08:11:43.602Z",
+    "lastCrawl": "2026-12-30T08:11:18.720Z",
     "journalRoute": "/prayers",
     "journalHits": [
       "/prayers (Prayer journal)"
