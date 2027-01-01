@@ -5836,3 +5836,8 @@ First night's evidence:
 - workflow: scout
 - conclusion: failure
 - commit: deb1061
+
+## 2027-01-01 smoke
+- workflow: smoke
+- conclusion: failure
+- commit: 28527a8
