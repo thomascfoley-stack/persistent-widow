@@ -451,10 +451,8 @@
     "/desk"
   ],
   "discovered": {
-    "lastCrawl": "2027-01-01T08:11:03.867Z",
-    "journalRoute": "/prayers",
-    "journalHits": [
-      "/prayers (Prayer journal)"
-    ]
+    "lastCrawl": "2027-01-02T08:10:32.195Z",
+    "journalRoute": null,
+    "journalHits": []
   }
 }
